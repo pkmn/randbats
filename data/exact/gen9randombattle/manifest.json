@@ -1,11 +1,8 @@
 {
   "format": "gen9randombattle",
-  "fresh": false,
-  "stale": {
-    "reason": "PS has changed config/formats.ts, sim/dex-moves.ts since these files were last found fresh"
-  },
-  "checked_at": "2026-12-03T10:53:50Z",
-  "checked_ps": "dd7a835cdc34cc02cbbfbc5c2e5dd6e21179ed24",
+  "fresh": true,
+  "checked_at": "2026-12-04T09:16:06Z",
+  "checked_ps": "992df22beea6b6338e2a3f939b4e1f00c7625109",
   "exact_slots": [1, 2, 3, 4, 5],
   "estimated_slots": [6],
   "slot6_estimate": {
@@ -20,7 +17,7 @@
   "logic": "a5f3afa7fed1f702837f3e6eedf2e5c3870dd541aaad9c6809195c56004bc815",
   "ps": "dd7a835cdc34cc02cbbfbc5c2e5dd6e21179ed24",
   "inputs": {
-    "config/formats.ts": "6f62ea9daeb293de66bdfdbea0ed22375ac70787dff095994481473548b2769a",
+    "config/formats.ts": "08398a53d29e927993f43526de411369422f2a46867e05d6c8159c9e03c89b60",
     "data/abilities.ts": "d346058dc1bcee56f2d5cb0b44dbaca173f4ee2895288acf6c2b0fc12027a935",
     "data/formats-data.ts": "6e86cc5ebe933039688f9605ae1462f7934b6dc0776dc371e33dfadd7c8660fa",
     "data/items.ts": "2e723c4972af88b555e30308e63b3ff2db405ff58cbc57e60490ef7afa6bae03",
@@ -35,7 +32,7 @@
     "sim/dex-data.ts": "6721e00d27766f1f981bd8c67a119cb838a5cd52de54520b807ac3e78eb80b6b",
     "sim/dex-formats.ts": "d2297e9e0a320ac536ed62f85008e5f093e2a5cbf89dbf9a4a5e5bc82fbcd5ad",
     "sim/dex-items.ts": "2b1034b79b4c365fa05ff8c5cf6d4acb0bb82a406752451e4635f64d58e1fc4a",
-    "sim/dex-moves.ts": "5c15a78ff4a491c1eecbda909c63535924589aba7e15b73a895d41e6b504f02f",
+    "sim/dex-moves.ts": "050374504829be3c0d449629de2e9e8a02330b293462b694e868ded28d18b1b8",
     "sim/dex-species.ts": "5f47308e655371968c3b4ddc6680cf0da1c92022c330625ca5cce71e3f0e43ce",
     "sim/prng.ts": "a3d9ff1e802fa34555c2d7db5fbf93bc306f9b0dccfc6fc871006e6377a5a919",
     "sim/teams.ts": "92209952a1121dda5eb201ab040f9559c9e30a7d5481c2ad19dd94872b4d81cd"
