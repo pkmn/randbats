@@ -2,11 +2,10 @@
   "format": "gen9randombattle",
   "fresh": false,
   "stale": {
-    "ps": "29f2d9969159fd23f8bb96e177a70072fe573b0e",
-    "reason": "PS has changed the generator, and the port no longer rebuilds its teams"
+    "reason": "PS has changed config/formats.ts, sim/dex-moves.ts since these files were last found fresh"
   },
-  "checked_at": "2026-11-22T22:44:18Z",
-  "checked_ps": "e7f50cd7bcb36348c631534a97ae8323b8189541",
+  "checked_at": "2026-12-03T10:53:50Z",
+  "checked_ps": "dd7a835cdc34cc02cbbfbc5c2e5dd6e21179ed24",
   "exact_slots": [1, 2, 3, 4, 5],
   "estimated_slots": [6],
   "slot6_estimate": {
@@ -15,33 +14,22 @@
     "seeds": [301, 302],
     "threads": 30
   },
-  "generated": "2026-11-01T23:27:17Z",
-  "code": "618dd3b947d9255240a644c03615422242e3b393f809b20d3e3f70aab34d6cd8",
-  "fingerprint": "8fbd51537446fe2751967b83a681d3cde804588aac1fa105e5f40da19ccb47b7",
-  "logic": "56475efc85eee36e1b523c01f48fbe39fba26034de4cca9c533309377414d9ac",
-  "ps": "5b01be81011ec12efa25dcfff49ea279a6029d6f",
-  "patches": [
-    {
-      "ps": "62597d90b2f888200dead4762f739f638ac1cf7c",
-      "levels": {
-        "Brute Bonnet": [80, 79],
-        "Lycanroc-Midnight": [89, 88],
-        "Swampert": [83, 82],
-        "Iron Thorns": [82, 81]
-      }
-    }
-  ],
+  "generated": "2026-12-03T10:53:42Z",
+  "code": "b440f5a4e5c62dc79d976aa0e2a600e1ebf8746f508f17e266d662134ba867f4",
+  "fingerprint": "30503a3e4deef367e9a3cab0a6ab5692c937cb28dbf9053c9c4a9af00be15208",
+  "logic": "a5f3afa7fed1f702837f3e6eedf2e5c3870dd541aaad9c6809195c56004bc815",
+  "ps": "dd7a835cdc34cc02cbbfbc5c2e5dd6e21179ed24",
   "inputs": {
-    "config/formats.ts": "8cca6d3e47f4852c4a8101031a51182cea100357a6dbcdb2a61fdef2abbb0058",
-    "data/abilities.ts": "e942ef6a75cdd50095f6b68c27e772ea91f2202714a30b04539ff17b7b93c065",
-    "data/formats-data.ts": "8bfa380bf1950ff9a9414af35c53784cb135c2db4e0e834bfe701153d9fb2bfe",
-    "data/items.ts": "6a9c7eeb9cfda861d9fb22084b10af46d03da4729981424ff155399907b66ed4",
-    "data/moves.ts": "19d96eac13d7d89f13b42a975672ee75b8ad4dac011c66898ea811f2e3ef7681",
-    "data/pokedex.ts": "5e572601f4700f99835845eee5cd3e53362e43d885e2753fcc32418f636b83ed",
-    "data/rulesets.ts": "75422eecf4489e7a23ccdf161c2af8caaee1a22bb2736957413de46335e34d6e",
-    "data/typechart.ts": "7b0eae126bdcf98edfd71cbe75af00b763f5f0d5db36024b6f3e7c5e4aea95ac",
-    "data/random-battles/gen9/sets.json": "6d97f98b0f1238f4b4e18795d053ac6a08f9beac873660f0d98070faeda24fcb",
-    "data/random-battles/gen9/teams.ts": "b09c2b9d39eb6c710d9381557125f7da5b81bd3e911ad7c0f6bc99037940cadd",
+    "config/formats.ts": "6f62ea9daeb293de66bdfdbea0ed22375ac70787dff095994481473548b2769a",
+    "data/abilities.ts": "d346058dc1bcee56f2d5cb0b44dbaca173f4ee2895288acf6c2b0fc12027a935",
+    "data/formats-data.ts": "6e86cc5ebe933039688f9605ae1462f7934b6dc0776dc371e33dfadd7c8660fa",
+    "data/items.ts": "2e723c4972af88b555e30308e63b3ff2db405ff58cbc57e60490ef7afa6bae03",
+    "data/moves.ts": "2f65fb16bc8431e14c6032149ae8790b8926562b44eda6cc47a9feee7a922fa2",
+    "data/pokedex.ts": "d5a43ae401ec72c69139b0dccd569874faa2de93047a647441c27420c4849457",
+    "data/rulesets.ts": "a999a235bfe8d0d5cf02d7461bf70f1839bf72cca6b70fda0d216132c6d7db31",
+    "data/typechart.ts": "9b4cd632118111e4f3154e2ad50e752e07463fbae655e85f44304101bd90b1ad",
+    "data/random-battles/gen9/sets.json": "365f8ff22fa6befd1afce7456309ceeb555601ff235933827d3d9691eba3fe49",
+    "data/random-battles/gen9/teams.ts": "62eb92d022cb4c33b7f11872d2ad4eb0cbac32f9f1109a32b12474ac38b88f3e",
     "sim/dex.ts": "e4541bdef8f8256e045549969b6b20a27083fd7078af91f59ac378335efee2b5",
     "sim/dex-abilities.ts": "9ec7acb30cef3c2681977ab833931b2a89e7bb48a884ae7f959981bc93797d3f",
     "sim/dex-data.ts": "6721e00d27766f1f981bd8c67a119cb838a5cd52de54520b807ac3e78eb80b6b",
@@ -50,6 +38,6 @@
     "sim/dex-moves.ts": "5c15a78ff4a491c1eecbda909c63535924589aba7e15b73a895d41e6b504f02f",
     "sim/dex-species.ts": "5f47308e655371968c3b4ddc6680cf0da1c92022c330625ca5cce71e3f0e43ce",
     "sim/prng.ts": "a3d9ff1e802fa34555c2d7db5fbf93bc306f9b0dccfc6fc871006e6377a5a919",
-    "sim/teams.ts": "58b78336904801fcec5cd003c1a7af7718adbd31ddd1155bff72913663c9b2cd"
+    "sim/teams.ts": "92209952a1121dda5eb201ab040f9559c9e30a7d5481c2ad19dd94872b4d81cd"
   }
 }
