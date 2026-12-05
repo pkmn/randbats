@@ -78,6 +78,7 @@ const getData = (format, doubles, baby) =>
         format.mod === 'gen1' ? 'gen1' : 'other');
 
 const getForme = (dex, pool, set) => {
+  if (set.speciesId) return dex.species.get(set.speciesId);
   if (dex.gen === 7 && set.species === 'Rayquaza' &&
     set.moves.includes('dragonascent') && !dex.items.get(set.item).zMove) {
     return dex.species.get('Rayquaza-Mega');
