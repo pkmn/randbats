@@ -1,6 +1,10 @@
 {
   "format": "gen9randombattle",
-  "fresh": true,
+  "fresh": false,
+  "stale": {
+    "ps": "7aa073fb2e466ad984fa24619312f87e42543a46",
+    "reason": "PS has changed what the generator reads since these files were computed"
+  },
   "checked_at": "2026-12-04T09:16:06Z",
   "checked_ps": "992df22beea6b6338e2a3f939b4e1f00c7625109",
   "exact_slots": [1, 2, 3, 4, 5],
